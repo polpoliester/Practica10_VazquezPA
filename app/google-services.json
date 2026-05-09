@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1001821191765",
+    "project_id": "login-bea4e",
+    "storage_bucket": "login-bea4e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001821191765:android:cd0eaf122939fde0255edc",
+        "android_client_info": {
+          "package_name": "com.example.practica10_241400"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChDJ9PHcunF_9Gzfb7acfQwILXWh8ZyNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001821191765:android:49169e7c33e4f77e255edc",
+        "android_client_info": {
+          "package_name": "vazquez.paul.practica10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChDJ9PHcunF_9Gzfb7acfQwILXWh8ZyNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
